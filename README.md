@@ -42,8 +42,8 @@ The core functions of Snake work stably. Possible improvements include difficult
 
 ## Source Code Note
 
-All source files are placed under `src/com/dcu/snake/` with comments inside. This project is written by myself. References to public resources are marked properly.
+All source files are placed under `src/com/dcu/snake/` with comments inside. **AI was used to assist with code writing, structure arrangement and document revision. The core logic understanding, verification and adjustment were completed by myself.** References to public resources are marked properly.
 
 ## Additional Information
 
-The whole project is uploaded to GitHub. I am the repository owner with multiple commit records.
+The whole project is uploaded to GitHub. I am the repository owner with multiple commit records.oject is uploaded to GitHub. I am the repository owner with multiple commit records.
