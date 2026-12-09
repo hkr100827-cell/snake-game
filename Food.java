@@ -1,27 +1,26 @@
 package com.dcu.snake;
 
-import java.util.Random;
 import java.util.List;
+import java.util.Random;
 
+/** 食物：在网格上随机生成，且不会落在蛇身里。 */
 public class Food {
     private Point pos;
-    private final int width;
-    private final int height;
+    private final int cols;
+    private final int rows;
     private final Random rand = new Random();
 
-    public Food(int width, int height) {
-        this.width = width;
-        this.height = height;
+    public Food(int cols, int rows) {
+        this.cols = cols;
+        this.rows = rows;
     }
 
     public void spawn(List<Point> snakeBody) {
-        Point newP;
+        Point next;
         do {
-            int x = rand.nextInt(width);
-            int y = rand.nextInt(height);
-            newP = new Point(x, y);
-        } while (snakeBody.contains(newP));
-        pos = newP;
+            next = new Point(rand.nextInt(cols), rand.nextInt(rows));
+        } while (snakeBody.contains(next));
+        pos = next;
     }
 
     public Point getPos() {
