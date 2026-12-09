@@ -46,4 +46,4 @@ All source files are placed under `src/com/dcu/snake/` with comments inside. **A
 
 ## Additional Information
 
-The whole project is uploaded to GitHub. I am the repository owner with multiple commit records.oject is uploaded to GitHub. I am the repository owner with multiple commit records.
+The whole project is uploaded to GitHub. I am the repository owner with multiple commit records.
