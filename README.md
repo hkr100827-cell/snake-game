@@ -1,45 +1,49 @@
-# Snake Game — Java Swing
-A classic Snake game built with Java Swing for the Java Programming course final project. The game loop runs on a dedicated thread, keyboard input controls the snake, and the UI is separated from the game model.
+## Project Introduction
 
-## Features
-- Arrow keys control the snake's direction (180° reversal is blocked)
-- Space to pause / resume
-- Random food placement that never overlaps the snake's body
-- Wall collision and self-collision detection
-- Score tracking (+10 per food)
-- Game-over dialog with final score
-- Click the game area to restore keyboard focus
+This is a Snake game implemented with Java Swing for the final course project. It supports snake movement, growing after eating food, collision detection, pausing and restarting.
 
-## Tech Stack
-- Java 8+
-- Swing (JFrame, JPanel, KeyAdapter)
-- Multi-threading (Runnable game loop)
+## Reason for Topic Selection
 
-## Project Structure
-snake-game/
-├── Direction.java
-├── Food.java
-├── GamePanel.java
-├── Point.java
-├── Snake.java
-├── SnakeGame.java
-└── README.md
-## How to Run
-### Eclipse / IntelliJ
-1. Import the project as a Java project.
-2. Run `SnakeGame.java` as a Java application.
+Snake has clear logic. It is suitable for practicing Java object-oriented programming, GUI drawing, keyboard event handling and multi-threading. It helps consolidate programming knowledge and is easy to develop and debug.
 
-### Controls
-| Key | Action |
-|-----|--------|
-| ↑ / ↓ / ← / → | Change direction |
-| Space | Pause / Resume |
-| Mouse click on panel | Regain keyboard focus |
+## Related Research
 
-## Game Rules
-- Eat the red food to grow and score 10 points.
-- Hitting a wall or your own body ends the game.
-- The snake cannot turn directly back on itself.
+References include materials about Java Swing graphics rendering, keyboard listeners and game loops. I studied game state control, grid coordinate management, wall and self-collision detection.
 
-## License
-Academic course project for personal submission only.
+## Program Design
+
+The project is divided into object-oriented modules:
+
+- `Direction`: Enum for moving directions, preventing the snake from turning back and colliding immediately
+- `Point`: Stores grid coordinates
+- `Food`: Generates food at random positions
+- `Snake`: Manages the snake’s body, movement, growth and collision check
+- `GamePanel`: Draws the game screen, captures keyboard input and runs the game loop
+- `SnakeGame`: Main entry class to create the game window
+
+## Program Implementation
+
+`JPanel` from Swing is used for rendering. Arrow keys and WASD control movement. A timer controls the game refresh rate. The snake grows when eating food. The game ends if it hits the wall or itself. Press Space to pause and Enter to restart.
+
+## Running and Result
+
+1. Compile: `javac -d out src/com/dcu/snake/*.java`
+2. Run: `java -cp out com.dcu.snake.SnakeGame`
+A game window will pop up. Control the snake to eat food and gain scores. The game stops on collision and supports pause and restart.
+
+## Result Analysis and Discussion
+
+The core functions of Snake work stably. Possible improvements include difficulty levels, score saving, sound effects and custom skins. Currently the speed is fixed; it can be adjusted to increase with the score.
+
+## References
+
+[1] Official Java Swing Documentation
+[2] Java Object-Oriented Programming Textbook
+
+## Source Code Note
+
+All source files are placed under `src/com/dcu/snake/` with comments inside. This project is written by myself. References to public resources are marked properly.
+
+## Additional Information
+
+The whole project is uploaded to GitHub. I am the repository owner with multiple commit records.
